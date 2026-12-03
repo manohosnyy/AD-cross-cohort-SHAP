@@ -1,0 +1,7 @@
+table,rows,same_rows,columns,columns_we_cannot_build,mismatching_columns
+Table1_cohorts.csv,8,True,7,-,none
+TableS1_heldout_performance.csv,9,True,8,-,none
+Table2_replicated_genes.csv,21,True,18,-,"replication_cross_cohort_pct_splits (1 cells, e.g. REPS1: ours=82.9 published=80.0)"
+TableS3_shap_meta_all_genes.csv,13117,True,25,-,"replication_cross_cohort_pct_splits (4 cells, e.g. REPS1: ours=82.9 published=80.0); ampad_direction (1700 cells, e.g. FYRD1: ours=nan published=no significant change)"
+TableS2_split_half_replication.csv,35,True,6,-,"cross_cohort_top5pct_shared (4 cells, e.g. 10: ours=63 published=62)"
+TableS4_permutation_null.csv,50,True,3,-,none

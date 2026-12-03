@@ -1,0 +1,75 @@
+section,metric,published,rerun,match
+1 data,GSE132903 n_AD/n_control,97/98,97/98,True
+1 data,GSE109887 n_AD/n_control,46/32,46/32,True
+1 data,GSE118553 n_AD/n_control,52/31,52/31,True
+1 data,GSE15222 n_AD/n_control,176/187,176/187,True
+1 data,GSE48350 n_AD/n_control,21/48,21/48,True
+1 data,GSE122063 n_AD/n_control,12/11,12/11,True
+1 data,GSE36980 n_AD/n_control,10/19,10/19,True
+1 data,GSE29378 n_AD/n_control,16/16,16/16,True
+1 data,shared genes,13117,13117,True
+1 data,samples,872,872,True
+2 performance,GSE132903 auroc,0.905,0.905,True
+2 performance,GSE132903 recall,0.856,0.856,True
+2 performance,GSE132903 specificity,0.765,0.765,True
+2 performance,GSE132903 auroc cell-scores-only,0.756,0.756,True
+2 performance,GSE109887 auroc,0.959,0.959,True
+2 performance,GSE109887 recall,0.87,0.87,True
+2 performance,GSE109887 specificity,0.969,0.969,True
+2 performance,GSE109887 auroc cell-scores-only,0.785,0.785,True
+2 performance,GSE118553 auroc,0.694,0.694,True
+2 performance,GSE118553 recall,0.519,0.519,True
+2 performance,GSE118553 specificity,0.742,0.742,True
+2 performance,GSE118553 auroc cell-scores-only,0.646,0.646,True
+2 performance,GSE15222 auroc,0.81,0.81,True
+2 performance,GSE15222 recall,0.688,0.688,True
+2 performance,GSE15222 specificity,0.813,0.813,True
+2 performance,GSE15222 auroc cell-scores-only,0.73,0.73,True
+2 performance,GSE48350 auroc,0.768,0.768,True
+2 performance,GSE48350 recall,0.714,0.714,True
+2 performance,GSE48350 specificity,0.604,0.604,True
+2 performance,GSE48350 auroc cell-scores-only,0.702,0.702,True
+2 performance,GSE122063 auroc,0.659,0.659,True
+2 performance,GSE122063 recall,0.583,0.583,True
+2 performance,GSE122063 specificity,0.545,0.545,True
+2 performance,GSE122063 auroc cell-scores-only,0.742,0.742,True
+2 performance,GSE36980 auroc,0.568,0.568,True
+2 performance,GSE36980 recall,0.5,0.5,True
+2 performance,GSE36980 specificity,0.526,0.526,True
+2 performance,GSE36980 auroc cell-scores-only,0.905,0.905,True
+2 performance,GSE29378 auroc,0.594,0.594,True
+2 performance,GSE29378 recall,0.5,0.5,True
+2 performance,GSE29378 specificity,0.562,0.562,True
+2 performance,GSE29378 auroc cell-scores-only,0.699,0.699,True
+2 performance,ALL (pooled) auroc,0.805,0.805,True
+2 performance,ALL (pooled) recall,0.712,0.712,True
+2 performance,ALL (pooled) specificity,0.758,0.758,True
+2 performance,ALL (pooled) auroc cell-scores-only,0.724,0.724,True
+3 SHAP meta,genes in both tables,13117,13117,True
+3 SHAP meta,Spearman of per-gene effect (want ~1),1.0,1.0,True
+3 SHAP meta,Spearman of per-gene p (want ~1),1.0,1.0,True
+3 SHAP meta,top-5% gene list overlap (of 656),656,656,True
+3 SHAP meta,DE-meta genes measured,120,120,True
+3 SHAP meta,DE-meta genes in SHAP top 5% (Fig 7),71,71,True
+4 split-half,number of splits,35,35,True
+4 split-half,top-5% size,655,655,True
+4 split-half,"median shared, single-cohort",51.0,51.0,True
+4 split-half,"median shared, cross-cohort",69.0,69.0,True
+4 split-half,"replicated genes (>=70%), cross-cohort",21,22,True
+4 split-half,"replicated genes (>=70%), single-cohort",5,5,True
+4 split-half,published 21 genes also replicated in rerun,21,21,True
+4 split-half,gene-list differences,missing in rerun: ,new in rerun: OLR1,False
+5 permutation,permutations,50,50,True
+5 permutation,genes q < 0.05,116,116,True
+5 permutation,genes q < 0.10,206,206,True
+5 permutation,real genes p<0.001,11,11,True
+5 permutation,null mean genes p<0.001,0.0,0.0,True
+5 permutation,real genes p<0.01,114,114,True
+5 permutation,null mean genes p<0.01,5.02,5.02,True
+5 permutation,published 21 genes with q < 0.05,20,20,True
+6 AMP-AD,genes compared,11417,11417,True
+6 AMP-AD,base rate,0.344,0.344,True
+6 AMP-AD,"precision top 5%, cross-cohort",0.506,0.506,True
+6 AMP-AD,"precision top 5%, DE meta",0.657,0.657,True
+6 AMP-AD,"replicated genes confirmed, same direction",18,18,True
+6 AMP-AD,not confirmed,"ECI2, ETNPPL, SLC4A4","ECI2, ETNPPL, OLR1, SLC4A4",False

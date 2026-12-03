@@ -1,0 +1,26 @@
+section,metric,with_GSE48350,without_GSE48350
+"held-out AUROC, genes",GSE132903,0.905,0.907
+"held-out AUROC, genes",GSE109887,0.959,0.965
+"held-out AUROC, genes",GSE118553,0.694,0.681
+"held-out AUROC, genes",GSE15222,0.81,0.802
+"held-out AUROC, genes",GSE122063,0.659,0.652
+"held-out AUROC, genes",GSE36980,0.568,0.547
+"held-out AUROC, genes",GSE29378,0.594,0.578
+"held-out AUROC, genes",ALL (pooled),0.805,0.81
+"held-out AUROC, cell scores only",ALL (pooled),0.724,0.729
+SHAP ranking,"Spearman of per-gene effect, 8 vs 7 cohorts",1.0,0.846
+SHAP ranking,top-5% genes shared (of 656),656.0,470.0
+SHAP ranking,genes with nominal p < 0.001,11.0,3.0
+SHAP ranking,genes with nominal p < 0.01,114.0,78.0
+agreement with DE meta,DE-meta genes in SHAP top 5% (of 120),71.0,67.0
+AMP-AD,precision of SHAP top 5% (base rate 0.344),0.506,0.486
+21 replicated genes,in SHAP top 5%,21.0,21.0
+21 replicated genes,in SHAP top 1%,21.0,18.0
+21 replicated genes,median SHAP rank percentile,0.16,0.26
+21 replicated genes,same SHAP direction,21.0,21.0
+21 replicated genes,replicated in >=70% of splits,21.0,15.0
+21 replicated genes,replicated in >=50% of splits,21.0,19.0
+split-half (35 4v4 vs 20 4v3),"genes replicated >=70%, cross-cohort",21.0,34.0
+split-half (35 4v4 vs 20 4v3),"genes replicated >=70%, single-cohort",5.0,42.0
+split-half (35 4v4 vs 20 4v3),"median top-5% shared, single-cohort",51.0,109.0
+split-half (35 4v4 vs 20 4v3),"median top-5% shared, cross-cohort",69.0,68.5

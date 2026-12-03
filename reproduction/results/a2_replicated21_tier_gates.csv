@@ -1,0 +1,22 @@
+,in_DE_table,DE_logFC,DE_FDR_dl,g_FDR,g_effect_size,g_consistency,g_ML,g_neuron_adj,Tier,SHAP_dir_agrees_DE,gates_failed
+ETNPPL,True,-0.362,5.4671234586695845e-06,True,True,False,False,True,3.0,True,"consistency, ML"
+SLC4A4,True,-0.09,0.2124973736741096,False,False,False,False,True,,True,"FDR, effect_size, consistency, ML"
+RIDA,True,-0.196,0.0015421300924809,True,False,False,False,True,3.0,True,"effect_size, consistency, ML"
+TXNDC15,True,-0.083,0.1277714851796189,False,False,False,False,True,,True,"FDR, effect_size, consistency, ML"
+TNIP1,True,0.225,0.0015565355141256,True,False,True,True,True,3.0,True,effect_size
+TMCO1,True,-0.076,0.032772506691226,True,False,False,False,True,3.0,True,"effect_size, consistency, ML"
+SCG3,True,-0.503,0.0005531036740578,True,True,True,True,True,1.0,True,none
+CALY,True,-0.533,6.157445901770455e-08,True,True,True,False,False,2.0,True,"ML, neuron_adj"
+SPP1,True,0.548,0.000332697849611,True,True,True,False,True,2.0,True,ML
+ARL4D,True,-0.203,0.0007304624543094,True,False,True,True,True,3.0,True,effect_size
+GFAP,True,0.587,0.0003073694810594,True,True,True,True,True,1.0,True,none
+ZNF618,True,0.206,9.600329685062466e-06,True,False,True,True,True,3.0,True,effect_size
+TDO2,True,-0.272,0.0018679095505325,True,True,True,False,False,2.0,True,"ML, neuron_adj"
+ECI2,True,-0.007,0.9195836948583934,False,False,False,False,True,,True,"FDR, effect_size, consistency, ML"
+TSPAN7,True,-0.535,0.000105650806718,True,True,True,False,False,2.0,True,"ML, neuron_adj"
+REPS1,True,-0.203,0.0065086148237852,True,False,True,False,True,3.0,True,"effect_size, ML"
+GIGYF2,True,0.124,8.988477407720839e-05,True,False,True,True,True,3.0,True,effect_size
+PFKFB3,True,0.292,6.883277879640342e-05,True,True,True,False,True,2.0,True,ML
+FANCB,True,0.31,0.0025365770726532,True,True,False,True,True,3.0,True,consistency
+TRIM8,True,0.142,0.0004185284390578,True,False,True,False,True,3.0,True,"effect_size, ML"
+DENND2D,True,0.156,0.0009709039392299,True,False,True,False,True,3.0,True,"effect_size, ML"

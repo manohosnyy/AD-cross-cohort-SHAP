@@ -1,0 +1,8 @@
+GSE132903: chosen C=0.0001  n=195  mean|d|=1.17e-04  max|d|=1.49e-03
+GSE109887: chosen C=0.0001  n=78  mean|d|=8.95e-05  max|d|=9.93e-04
+GSE118553: chosen C=0.0001  n=83  mean|d|=8.06e-05  max|d|=1.12e-03
+GSE15222: chosen C=0.0001  n=363  mean|d|=1.30e-04  max|d|=2.58e-03
+GSE48350: chosen C=0.0001  n=69  mean|d|=8.92e-05  max|d|=3.02e-03
+GSE122063: chosen C=0.01  n=23  mean|d|=2.63e-04  max|d|=3.31e-03
+GSE36980: chosen C=0.1  n=29  mean|d|=3.14e-04  max|d|=4.72e-03
+GSE29378: chosen C=0.001  n=32  mean|d|=1.37e-04  max|d|=1.82e-03
